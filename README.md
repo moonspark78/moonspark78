@@ -62,8 +62,7 @@
 
 # 📊 GitHub Stats:
 
-![Langages par dépôt](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=moonspark78&theme=radical)
-![Langages par commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=moonspark78&theme=radical)
+![Top Langs](https://github-readme-stats-two-nu-82.vercel.app/api/top-langs/?username=moonspark78&theme=radical&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&card_width=450&v=6)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
